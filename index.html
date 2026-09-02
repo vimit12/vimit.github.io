@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vimit | Software Developer & SRE</title>
+    <title>Vimit | Senior Backend & Python Engineer</title>
     <meta name="description"
-        content="Portfolio of Vimit, a Senior Consultant & DevOps Engineer specializing in Python, AWS, and Scalable Backend Systems.">
+        content="Portfolio of Vimit, a Senior Backend & Python Engineer with 9+ years of experience designing and building scalable distributed systems, microservices, REST APIs, and AWS cloud architectures.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +27,7 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
-            <a href="#" class="logo">Vimit</a>
+            <a href="#home" class="logo">Vimit<span>.</span></a>
             <button class="menu-toggle" aria-label="Toggle navigation">
                 <i class="fas fa-bars"></i>
             </button>
@@ -36,6 +36,7 @@
                 <a href="#skills" class="nav-link">Skills</a>
                 <a href="#projects" class="nav-link">Projects</a>
                 <a href="#experience" class="nav-link">Experience</a>
+                <a href="#ai-genai" class="nav-link">AI & GenAI</a>
                 <a href="#contact" class="nav-link">Contact</a>
                 <a href="Vimit_CV.pdf" class="btn btn-outline" target="_blank">Resume</a>
             </div>
@@ -46,111 +47,158 @@
     <section class="hero" id="home">
         <div class="container">
             <div class="hero-content">
-                <span class="hero-subtitle">Hello, I'm Vimit</span>
-                <h1>Engineering <span class="text-gradient">Scalable Backends</span> & Reliable Cloud Systems.</h1>
+                <span class="hero-subtitle">Senior Backend Engineer</span>
+                <h1>Building <span class="text-gradient">scalable systems</span> with Python.</h1>
                 <p class="hero-description">
-                    Senior Consultant & DevOps Engineer with 8+ years of experience building resilient cloud-native
-                    architectures, automation tooling, and high-performance APIs.
+                    9+ years of software engineering experience designing and building backend services, high-throughput REST APIs, and scalable distributed architectures using Python, modern backend frameworks, and AWS.
                 </p>
-                <div style="display: flex; gap: 1rem;">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-code-branch"></i> View Projects</a>
+                    <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Get In Touch</a>
                 </div>
             </div>
         </div>
-        <!-- Abstract Background Shapes -->
-        <div class="hero-visual">
-            <!-- Can add SVG or 3D element here later -->
-        </div>
+        <div class="hero-visual"></div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="section">
         <div class="container">
             <h2 class="section-title">About Me</h2>
-            <div class="glass-card">
+            <div class="glass-card about-card">
                 <p>
-                    I am a <strong>Senior Consultant and DevOps Engineer</strong> with over 8 years of experience in
-                    designing, developing, and automating large-scale distributed systems. My expertise lies in building
-                    robust, cloud-native enterprise solutions that scale efficiently.
+                    I am a <strong>Senior Backend Engineer</strong> with over <strong>9 years of software engineering experience</strong>, specializing in architecting, developing, and operating resilient backend systems, REST APIs, and microservices at scale.
                 </p>
                 <p>
-                    I specialize in <strong>Backend Architecture</strong> and <strong>Cloud Infrastructure</strong>,
-                    leading cross-functional teams to deliver high-quality web applications. From architecting
-                    microservices in <strong>Python (FastAPI/Django)</strong> to orchestrating containerized workloads
-                    on <strong>AWS</strong>, I focus on creating developer-friendly platforms that increase velocity
-                    while reducing operational risk.
+                    My core foundation centers around <strong>Python</strong> (FastAPI, Django, Django REST Framework, Flask), <strong>distributed system design</strong>, and <strong>database-driven applications</strong>. Throughout my career, I have taken end-to-end technical ownership of backend platforms—from schema modeling across PostgreSQL, MongoDB, and Redis to optimizing asynchronous workloads, caching strategies, and high-availability cloud deployments on <strong>AWS</strong>.
                 </p>
                 <p>
-                    My philosophy is simple: <strong>Clarity, Reliability, and Automation</strong>. I have a proven
-                    track record of automating infrastructure provisioning with CloudFormation and Python (Boto3),
-                    streamlining CI/CD pipelines, and ensuring 99.99% system availability.
+                    My engineering journey originated in geospatial computing and spatial data engineering, where I engineered spatial queries, data processing pipelines, and PostGIS solutions. That early data-intensive foundation catalyzed my natural progression into large-scale backend engineering, API architecture, and distributed services.
+                </p>
+                <p>
+                    I emphasize production-grade engineering: clean application architecture, measurable system performance, clear domain boundaries, and pragmatic automation that keeps mission-critical services highly available and maintainable.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Core Expertise Section -->
     <section id="skills" class="section">
         <div class="container">
-            <h2 class="section-title">Technical Expertise</h2>
+            <h2 class="section-title">Core Expertise</h2>
+            <p class="section-subtitle">A deep focus on backend engineering, system scalability, and cloud architecture.</p>
+
             <div class="skills-grid">
 
-                <!-- Backend -->
-                <div class="glass-card skill-category">
-                    <h3><i class="fas fa-code"></i> Backend Engineering</h3>
+                <!-- 1. Backend Engineering (Primary) -->
+                <div class="glass-card skill-category skill-primary">
+                    <div class="skill-category-header">
+                        <div class="skill-badge-icon"><i class="fas fa-server"></i></div>
+                        <div>
+                            <span class="skill-level-tag">Core Focus</span>
+                            <h3>Backend Engineering</h3>
+                        </div>
+                    </div>
                     <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Django</span>
-                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag highlighted">Python</span>
+                        <span class="skill-tag highlighted">FastAPI</span>
+                        <span class="skill-tag highlighted">Django</span>
+                        <span class="skill-tag highlighted">Django REST Framework</span>
                         <span class="skill-tag">Flask</span>
-                        <span class="skill-tag">RESTful APIs</span>
+                        <span class="skill-tag">REST APIs</span>
                         <span class="skill-tag">Microservices</span>
+                        <span class="skill-tag">API Design</span>
+                        <span class="skill-tag">Async Programming</span>
+                        <span class="skill-tag">Backend Architecture</span>
                     </div>
                 </div>
 
-                <!-- Cloud & DevOps -->
-                <div class="glass-card skill-category">
-                    <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+                <!-- 2. System Design (Primary) -->
+                <div class="glass-card skill-category skill-primary">
+                    <div class="skill-category-header">
+                        <div class="skill-badge-icon"><i class="fas fa-sitemap"></i></div>
+                        <div>
+                            <span class="skill-level-tag">Core Focus</span>
+                            <h3>System Design</h3>
+                        </div>
+                    </div>
                     <div class="skill-tags">
-                        <span class="skill-tag">AWS (EC2, S3, VPC, IAM)</span>
-                        <span class="skill-tag">CloudFormation</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">Jenkins</span>
-                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag highlighted">Distributed Systems</span>
+                        <span class="skill-tag highlighted">Scalability</span>
+                        <span class="skill-tag">High Availability</span>
+                        <span class="skill-tag">Fault Tolerance</span>
+                        <span class="skill-tag">Load Balancing</span>
+                        <span class="skill-tag">Caching Strategies</span>
+                        <span class="skill-tag">Database Design</span>
+                        <span class="skill-tag">Auth & Authorization</span>
+                        <span class="skill-tag">Asynchronous Processing</span>
+                        <span class="skill-tag">Performance Optimization</span>
+                    </div>
+                </div>
+
+                <!-- 3. Databases -->
+                <div class="glass-card skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-badge-icon"><i class="fas fa-database"></i></div>
+                        <div>
+                            <span class="skill-level-tag">Data Tier</span>
+                            <h3>Databases & Storage</h3>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag highlighted">PostgreSQL</span>
+                        <span class="skill-tag highlighted">MongoDB</span>
+                        <span class="skill-tag highlighted">Redis</span>
+                        <span class="skill-tag">Elasticsearch</span>
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">PostGIS</span>
+                    </div>
+                </div>
+
+                <!-- 4. AWS & Cloud -->
+                <div class="glass-card skill-category">
+                    <div class="skill-category-header">
+                        <div class="skill-badge-icon"><i class="fab fa-aws"></i></div>
+                        <div>
+                            <span class="skill-level-tag">Cloud Infrastructure</span>
+                            <h3>AWS</h3>
+                        </div>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag highlighted">EC2</span>
+                        <span class="skill-tag highlighted">S3</span>
+                        <span class="skill-tag highlighted">Lambda</span>
+                        <span class="skill-tag">ECS</span>
+                        <span class="skill-tag">ECR</span>
+                        <span class="skill-tag">IAM</span>
+                        <span class="skill-tag">Cognito</span>
+                        <span class="skill-tag">Step Functions</span>
+                        <span class="skill-tag">CloudWatch</span>
+                        <span class="skill-tag">CloudTrail</span>
+                        <span class="skill-tag">Route 53</span>
+                        <span class="skill-tag">ALB / NLB</span>
                         <span class="skill-tag">Boto3</span>
                     </div>
                 </div>
 
-                <!-- System Design -->
-                <div class="glass-card skill-category">
-                    <h3><i class="fas fa-sitemap"></i> System Design</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Microservices</span>
-                        <span class="skill-tag">Distributed Systems</span>
-                        <span class="skill-tag">Load Balancing</span>
-                        <span class="skill-tag">Design Patterns (MVT, OOP)</span>
-                        <span class="skill-tag">RESTful Architecture</span>
+                <!-- 5. Supporting Engineering (Visually Subordinated) -->
+                <div class="glass-card skill-category skill-supporting">
+                    <div class="skill-category-header">
+                        <div class="skill-badge-icon"><i class="fas fa-tools"></i></div>
+                        <div>
+                            <span class="skill-level-tag supporting">Supporting Capability</span>
+                            <h3>Engineering Operations</h3>
+                        </div>
                     </div>
-                </div>
-                <div class="glass-card skill-category">
-                    <h3><i class="fas fa-database"></i> Databases</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">MongoDB</span>
-                        <span class="skill-tag">Redis</span>
-                        <span class="skill-tag">Spatial DBs</span>
-                    </div>
-                </div>
-
-                <!-- Frontend -->
-                <div class="glass-card skill-category">
-                    <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Vue.js</span>
-                        <span class="skill-tag">HTML5/CSS3</span>
-                        <span class="skill-tag">Vuetify</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Docker Compose</span>
+                        <span class="skill-tag">Docker Swarm</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">CI/CD</span>
+                        <span class="skill-tag">NGINX</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">Shell Scripting</span>
                     </div>
                 </div>
 
@@ -162,87 +210,176 @@
     <section id="projects" class="section">
         <div class="container">
             <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Real-world systems highlighting backend architecture, API engineering, databases, and scalability.</p>
+
             <div class="projects-grid">
 
-                <!-- Project 1 -->
+                <!-- Project 1: Simulation Center Platform -->
                 <div class="glass-card project-card">
                     <div class="project-header">
-                        <div class="project-icon"><i class="fas fa-robot"></i></div>
-                        <div class="project-links">
-                            <!-- <a href="#"><i class="fab fa-github"></i></a> -->
-                        </div>
+                        <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+                        <span class="project-badge">Backend Architecture</span>
                     </div>
-                    <h3>SRE Autoremediation Platform</h3>
-                    <p>
-                        Built a comprehensive automation platform to remediate incidents, unify alerts, and provide
-                        runbooks for responders. Integrated Prometheus, Grafana, and ELK Stack for proactive incident
-                        response and system health monitoring.
-                    </p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>Vue.js</span>
-                        <span>Prometheus</span>
-                        <span>Jenkins</span>
+                    <h3 class="project-title">Simulation Center Platform (TEL, CCL, NEL)</h3>
+                    
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-exclamation-circle"></i> Problem</span>
+                        <p class="block-text">Training and evaluation laboratory platforms needed a robust, high-throughput backend to orchestrate concurrent training sessions, laboratory equipment telemetry, and state synchronization without latency bottlenecks.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-lightbulb"></i> Solution</span>
+                        <p class="block-text">Architected modular backend services utilizing Django and FastAPI to handle laboratory session workflows, telemetry ingestion, and simulation state coordination across multi-tenant environments.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-cogs"></i> Engineering</span>
+                        <p class="block-text">Designed asynchronous REST endpoints, integrated Redis caching and state storage, structured MongoDB and PostgreSQL schemas for simulation data, and containerized microservices orchestrated with Docker Swarm and MinIO S3 storage.</p>
+                    </div>
+
+                    <div class="project-tech-footer">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">FastAPI</span>
+                        <span class="tech-pill">Django</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">MongoDB</span>
+                        <span class="tech-pill">Redis</span>
+                        <span class="tech-pill">MinIO / S3</span>
+                        <span class="tech-pill">Docker Swarm</span>
                     </div>
                 </div>
 
-                <!-- Project 2 -->
+                <!-- Project 2: High-Availability Backend & Incident Automation Engine -->
                 <div class="glass-card project-card">
                     <div class="project-header">
-                        <div class="project-icon"><i class="fas fa-vr-cardboard"></i></div>
+                        <div class="project-icon"><i class="fas fa-microchip"></i></div>
+                        <span class="project-badge">Distributed Systems</span>
                     </div>
-                    <h3>Simulation Center Platform</h3>
-                    <p>
-                        Contributed to the development of the Simulation Center platform (TEL, CCL, NEL) to support
-                        training and evaluation labs. Built scalable backend services using Django and FastAPI to handle
-                        real-time simulation data.
-                    </p>
-                    <div class="project-tech">
-                        <span>Django</span>
-                        <span>Vue.js</span>
-                        <span>PostgreSQL</span>
-                        <span>Docker Swarm</span>
-                        <span>Redis</span>
+                    <h3 class="project-title">Enterprise Incident Automation & Health Platform</h3>
+                    
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-exclamation-circle"></i> Problem</span>
+                        <p class="block-text">Enterprise production environments suffered from fragmented alerting streams and manual triage overhead during operational anomalies, necessitating high-speed, reliable incident ingestion and self-healing execution.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-lightbulb"></i> Solution</span>
+                        <p class="block-text">Engineered a centralized, event-driven backend service in FastAPI that ingests alerts, evaluates remediation runbooks programmatically, and initiates automated remediation actions with full audit observability.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-cogs"></i> Engineering</span>
+                        <p class="block-text">Implemented asynchronous webhook ingestion endpoints, Redis-backed event deduplication queues, PostgreSQL for state and runbook definitions, and integrated Prometheus/ELK for comprehensive diagnostic tracing.</p>
+                    </div>
+
+                    <div class="project-tech-footer">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">FastAPI</span>
+                        <span class="tech-pill">REST APIs</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">Redis</span>
+                        <span class="tech-pill">AWS EC2</span>
+                        <span class="tech-pill">Docker</span>
                     </div>
                 </div>
 
-                <!-- Project 3 -->
+                <!-- Project 3: SafelyBack & MoveTek Distributed Fleet & Backup Services -->
                 <div class="glass-card project-card">
                     <div class="project-header">
                         <div class="project-icon"><i class="fas fa-shield-alt"></i></div>
+                        <span class="project-badge">AWS & Cloud Backend</span>
                     </div>
-                    <h3>SafelyBack & MoveTek</h3>
-                    <p>
-                        Implemented high-availability backup solutions and transportation services. Focused on
-                        automation, data integrity, and real-time tracking using AWS Lambda, S3, and MongoDB.
-                    </p>
-                    <div class="project-tech">
-                        <span>AWS Lambda</span>
-                        <span>S3</span>
-                        <span>MongoDB</span>
-                        <span>Docker</span>
-                        <span>Angular</span>
+                    <h3 class="project-title">SafelyBack & MoveTek Distributed Fleet & Storage Services</h3>
+                    
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-exclamation-circle"></i> Problem</span>
+                        <p class="block-text">Transportation fleets and mission-critical enterprise systems required resilient automated backup coordination, strict data verification, and real-time tracking pipelines operating with high availability.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-lightbulb"></i> Solution</span>
+                        <p class="block-text">Developed serverless and containerized backend components coordinating automated snapshotting, scheduled backups, and live asset tracking endpoints with high data integrity guarantees.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-cogs"></i> Engineering</span>
+                        <p class="block-text">Leveraged AWS Lambda, S3, and Boto3 for event-driven storage operations, built robust REST APIs backed by MongoDB and Redis for low-latency operational data, and deployed scalable container workloads via Docker.</p>
+                    </div>
+
+                    <div class="project-tech-footer">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">FastAPI / Django</span>
+                        <span class="tech-pill">AWS Lambda</span>
+                        <span class="tech-pill">AWS S3</span>
+                        <span class="tech-pill">Boto3</span>
+                        <span class="tech-pill">MongoDB</span>
+                        <span class="tech-pill">Redis</span>
                     </div>
                 </div>
 
-                <!-- Project 4 -->
+                <!-- Project 4: TradeIndia B2B Enterprise Platform Services -->
+                <div class="glass-card project-card">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-store"></i></div>
+                        <span class="project-badge">E-Commerce & Scalability</span>
+                    </div>
+                    <h3 class="project-title">TradeIndia B2B Enterprise Core Services</h3>
+                    
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-exclamation-circle"></i> Problem</span>
+                        <p class="block-text">A high-volume B2B trade marketplace required fast catalog querying, secure business communication APIs, and resilient data processing pipelines for high concurrent merchant traffic.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-lightbulb"></i> Solution</span>
+                        <p class="block-text">Developed backend APIs and business logic services using Python and Django to power supplier-buyer matching, inquiry processing, and transaction management.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-cogs"></i> Engineering</span>
+                        <p class="block-text">Designed optimized relational schemas in PostgreSQL, implemented caching layers with Redis, built scalable REST endpoints, and automated background data processing workflows via shell scripting and Linux daemons.</p>
+                    </div>
+
+                    <div class="project-tech-footer">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">Django</span>
+                        <span class="tech-pill">REST APIs</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">Redis</span>
+                        <span class="tech-pill">Linux</span>
+                    </div>
+                </div>
+
+                <!-- Project 5: Geospatial Data Engine & Spatial APIs -->
                 <div class="glass-card project-card">
                     <div class="project-header">
                         <div class="project-icon"><i class="fas fa-map-marked-alt"></i></div>
+                        <span class="project-badge">Spatial Data Engineering</span>
                     </div>
-                    <h3>Geospatial & HR Systems</h3>
-                    <p>
-                        Developed GIS applications for MapmyIndia and Ramtech using ArcGIS and QGIS. Also contributed to
-                        HR management systems and Tradeindia.com, focusing on seamless user experience and data
-                        management.
-                    </p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>PostGIS</span>
-                        <span>ArcGIS</span>
-                        <span>QGIS</span>
-                        <span>SQL</span>
+                    <h3 class="project-title">Geospatial Processing Engine & Spatial APIs (MapmyIndia)</h3>
+                    
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-exclamation-circle"></i> Problem</span>
+                        <p class="block-text">High-scale map datasets and location services required heavy spatial transformations, geofencing computations, and spatial index querying over massive geographic coordinates.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-lightbulb"></i> Solution</span>
+                        <p class="block-text">Engineered automated Python data processing workflows, spatial queries, and backend scripts to ingest, transform, and structure spatial layers for geographic search and visualization.</p>
+                    </div>
+
+                    <div class="project-section-block">
+                        <span class="block-label"><i class="fas fa-cogs"></i> Engineering</span>
+                        <p class="block-text">Authored high-performance spatial SQL procedures in PostGIS/PostgreSQL, automated large-scale dataset conversions using Python, and integrated ESRI ArcGIS and QGIS spatial databases.</p>
+                    </div>
+
+                    <div class="project-tech-footer">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">PostGIS</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">Spatial SQL</span>
+                        <span class="tech-pill">ArcGIS</span>
+                        <span class="tech-pill">QGIS</span>
                     </div>
                 </div>
 
@@ -250,58 +387,151 @@
         </div>
     </section>
 
-    <!-- Experience Section -->
+    <!-- Professional Experience Section -->
     <section id="experience" class="section">
         <div class="container">
-            <h2 class="section-title">Experience</h2>
+            <h2 class="section-title">Professional Experience</h2>
+            <p class="section-subtitle">9+ years of progressive software and backend engineering leadership across enterprise environments.</p>
+
             <div class="timeline">
 
-                <!-- Role 1 -->
+                <!-- Role 1: Hitachi Vantara -->
                 <div class="timeline-item">
-                    <span class="timeline-date">Sep 2023 - Present</span>
-                    <h3 class="timeline-role">Senior Consultant</h3>
-                    <div class="timeline-company">Hitachi, Bengaluru</div>
-                    <p>
-                        Leading SRE initiatives to enhance service reliability and automate cloud infrastructure using
-                        AWS. Designed FastAPI microservices, automated provisioning with CloudFormation and Boto3, and
-                        improved CI/CD velocity. Awarded Best Performer and Pinnacle Award.
+                    <span class="timeline-date">Sep 2023 – Present</span>
+                    <h3 class="timeline-role">Senior Consultant 2</h3>
+                    <div class="timeline-company">Hitachi Vantara, Bengaluru</div>
+                    <p class="timeline-desc">
+                        Drive backend architecture, microservices development, and scalable cloud engineering using Python and AWS:
                     </p>
+                    <ul class="timeline-points">
+                        <li>Designed, developed, and optimized high-performance <strong>FastAPI microservices</strong> and backend APIs to support mission-critical enterprise workflows.</li>
+                        <li>Architected backend application infrastructure on <strong>AWS</strong>, leveraging EC2, S3, Boto3, and CloudFormation to automate resilient provisioning and cut environment setup time.</li>
+                        <li>Engineered end-to-end backend observability and event-handling pipelines, integrating Redis, Prometheus, Grafana, and ELK Stack for proactive incident remediation.</li>
+                        <li>Streamlined deployment automation and CI/CD pipelines in Jenkins to ensure fast, repeatable, and zero-downtime releases.</li>
+                        <li>Honored with the <strong>Best Performer</strong> and <strong>Pinnacle Award</strong> for outstanding technical contributions and system reliability achievements.</li>
+                    </ul>
                 </div>
 
-                <!-- Role 2 -->
+                <!-- Role 2: Capgemini -->
                 <div class="timeline-item">
-                    <span class="timeline-date">Dec 2021 - Sep 2023</span>
+                    <span class="timeline-date">Dec 2021 – Sep 2023</span>
                     <h3 class="timeline-role">Professional II</h3>
                     <div class="timeline-company">Capgemini, Bengaluru</div>
-                    <p>
-                        Led full-stack projects using Python, Django, and Vue.js. Architected load balancers and scaling
-                        strategies for production services. Received Highest Rating for exceptional performance and
-                        recognized as Employee of the Month.
+                    <p class="timeline-desc">
+                        Led backend and web application development projects using Python, Django, and modern API frameworks:
                     </p>
+                    <ul class="timeline-points">
+                        <li>Architected and implemented production backend services using <strong>Python, Django, and FastAPI</strong>, ensuring clean modular codebases and high test coverage.</li>
+                        <li>Engineered scaling and high-availability strategies, including horizontal service scaling, database query optimization, Redis caching layers, and load balancer traffic routing (round-robin, least-connections).</li>
+                        <li>Directed deployment workflows and CI/CD automation, ensuring seamless delivery across staging and production clusters.</li>
+                        <li>Mentored junior developers on software design patterns, conducted thorough code reviews, and enforced architectural best practices.</li>
+                        <li>Recognized with the <strong>Highest Rating</strong> for exceptional performance and awarded <strong>Employee of the Month</strong>.</li>
+                    </ul>
                 </div>
 
-                <!-- Role 3 -->
+                <!-- Role 3: Nuage BizTech -->
                 <div class="timeline-item">
-                    <span class="timeline-date">Jun 2020 - Nov 2021</span>
+                    <span class="timeline-date">Jun 2020 – Nov 2021</span>
                     <h3 class="timeline-role">Software Developer</h3>
                     <div class="timeline-company">Nuage BizTech, Noida</div>
-                    <p>
-                        Developed REST APIs with Django DRF. Managed AWS EC2/S3 infrastructure and containerized
-                        applications using Docker and Nginx.
+                    <p class="timeline-desc">
+                        Focused on REST API design, backend database integration, and cloud-backed deployments:
                     </p>
+                    <ul class="timeline-points">
+                        <li>Developed RESTful APIs and web services using <strong>Django REST Framework (DRF)</strong> with robust serialization and authentication.</li>
+                        <li>Implemented core application business logic leveraging Django MVT architecture and object-oriented Python design patterns.</li>
+                        <li>Managed cloud environments on <strong>AWS (EC2, S3)</strong> and containerized applications using Docker with NGINX reverse proxy configurations.</li>
+                        <li>Automated background data tasks, cleanup scripts, and cron jobs; recognized as <strong>Employee of the Month</strong> for rapid delivery.</li>
+                    </ul>
                 </div>
 
-                <!-- Role 4 -->
+                <!-- Role 4: TradeIndia -->
                 <div class="timeline-item">
-                    <span class="timeline-date">Aug 2019 - Jun 2020</span>
+                    <span class="timeline-date">Aug 2019 – Jun 2020</span>
                     <h3 class="timeline-role">Software Developer</h3>
-                    <div class="timeline-company">Infocom Network Ltd (TradeIndia), Noida</div>
-                    <p>
-                        Built B2B web applications using Python/Django. Automated system tasks using Shell scripting and
-                        Linux tools.
+                    <div class="timeline-company">Infocom Network Ltd. (TradeIndia), Noida</div>
+                    <p class="timeline-desc">
+                        Engineered backend services and business features for India's leading B2B e-commerce platform:
+                    </p>
+                    <ul class="timeline-points">
+                        <li>Built B2B web application backends and data pipelines utilizing <strong>Python and Django</strong>, integrated with relational databases.</li>
+                        <li>Implemented data processing scripts, Map-Reduce workflows, and Unix/Linux automation via Bash and crontab.</li>
+                        <li>Collaborated in Agile sprints using Git, focusing on query optimization and reliable API endpoints for high traffic volume.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 5: MapmyIndia -->
+                <div class="timeline-item">
+                    <span class="timeline-date">Apr 2018 – Aug 2019</span>
+                    <h3 class="timeline-role">GIS Developer</h3>
+                    <div class="timeline-company">CE Info Systems Ltd. (MapmyIndia), New Delhi</div>
+                    <p class="timeline-desc">
+                        Formed foundational data engineering and spatial analysis expertise that transitioned into full software engineering:
+                    </p>
+                    <ul class="timeline-points">
+                        <li>Developed geospatial data processing scripts using <strong>Python and SQL</strong>, managing spatial database queries and schema design.</li>
+                        <li>Handled geographic data workflows and transformations with PostGIS, ESRI ArcGIS, and QGIS for map products.</li>
+                        <li>Collaborated with engineering teams to integrate spatial backend components into consumer mapping applications.</li>
+                    </ul>
+                </div>
+
+                <!-- Role 6: Ramtech -->
+                <div class="timeline-item">
+                    <span class="timeline-date">Nov 2017 – Apr 2018</span>
+                    <h3 class="timeline-role">GIS Executive</h3>
+                    <div class="timeline-company">Ramtech Software Solutions, Noida</div>
+                    <p class="timeline-desc">
+                        Beginning of professional technical career: spatial data analysis, automation scripts in Python, and database manipulation using SQL.
                     </p>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <!-- AI & GenAI Section (Emerging Technical Focus) -->
+    <section id="ai-genai" class="section">
+        <div class="container">
+            <h2 class="section-title">Exploring AI & GenAI</h2>
+            <p class="section-subtitle">Applying 9+ years of backend architecture and system-design depth to modern LLM and agentic systems.</p>
+
+            <div class="glass-card ai-card">
+                <div class="ai-header">
+                    <div class="ai-badge-icon"><i class="fas fa-brain"></i></div>
+                    <div>
+                        <span class="ai-status-pill">Emerging Exploration</span>
+                        <h3 class="ai-title">Backend-Driven AI Systems</h3>
+                    </div>
+                </div>
+
+                <p class="ai-statement">
+                    Currently exploring and building with modern LLM and agentic AI technologies, applying my backend engineering and system-design experience to AI applications.
+                </p>
+
+                <div class="ai-frameworks-grid">
+                    <div class="ai-framework-item">
+                        <h4><i class="fas fa-link"></i> LangChain</h4>
+                        <p>LLM application development, prompt composition, tool integrations, and retrieval pipelines.</p>
+                    </div>
+                    <div class="ai-framework-item">
+                        <h4><i class="fas fa-project-diagram"></i> LangGraph</h4>
+                        <p>Stateful and agentic workflow orchestration, cyclical execution graphs, and multi-agent coordination.</p>
+                    </div>
+                    <div class="ai-framework-item">
+                        <h4><i class="fas fa-search-plus"></i> LangSmith</h4>
+                        <p>Tracing, debugging, latency analysis, and systematic evaluation of production LLM applications.</p>
+                    </div>
+                </div>
+
+                <div class="ai-stack-tags">
+                    <span class="ai-stack-tag">RAG Architecture</span>
+                    <span class="ai-stack-tag">AI Agents</span>
+                    <span class="ai-stack-tag">AWS Bedrock</span>
+                    <span class="ai-stack-tag">OpenAI</span>
+                    <span class="ai-stack-tag">Anthropic Claude</span>
+                    <span class="ai-stack-tag">Vector Databases</span>
+                    <span class="ai-stack-tag">Prompt Engineering</span>
+                </div>
             </div>
         </div>
     </section>
@@ -310,9 +540,8 @@
     <section id="contact" class="section">
         <div class="container">
             <h2 class="section-title" style="text-align: center;">Get In Touch</h2>
-            <p style="text-align: center; max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem;">
-                I'm currently available for consulting and new opportunities. Feel free to reach out through any of the
-                channels below.
+            <p style="text-align: center; max-width: 620px; margin: 0 auto 2rem; font-size: 1.1rem;">
+                Interested in discussing scalable backend architecture, Python engineering, or new opportunities? Let's connect.
             </p>
 
             <div class="contact-grid">
@@ -344,7 +573,7 @@
                 </a>
 
                 <!-- LinkedIn -->
-                <a href="https://www.linkedin.com/in/vimit-539028159/" target="_blank" class="contact-card">
+                <a href="https://www.linkedin.com/in/vimit-539028159/" target="_blank" class="contact-card" rel="noopener noreferrer">
                     <div class="contact-icon-wrapper">
                         <i class="fab fa-linkedin-in"></i>
                     </div>
@@ -353,12 +582,12 @@
                 </a>
 
                 <!-- GitHub -->
-                <a href="https://github.com/vimit12/" target="_blank" class="contact-card">
+                <a href="https://github.com/vimit12/" target="_blank" class="contact-card" rel="noopener noreferrer">
                     <div class="contact-icon-wrapper">
                         <i class="fab fa-github"></i>
                     </div>
                     <div class="contact-label">GitHub</div>
-                    <div class="contact-value">github.com</div>
+                    <div class="contact-value">github.com/vimit12</div>
                 </a>
 
                 <!-- Location -->
@@ -376,7 +605,7 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; <span id="current-year"></span> Vimit. All rights reserved.</p>
+            <p>&copy; <span id="current-year"></span> Vimit. Senior Backend & Python Engineer. All rights reserved.</p>
         </div>
     </footer>
 

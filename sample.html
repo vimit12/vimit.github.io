@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vimit — Senior Consultant & SRE</title>
+    <meta name="description"
+        content="Vimit — Senior Consultant, Software Developer, SRE. Python, AWS, DevOps, FastAPI, Django, Vue.js." />
+    <style>
+        :root {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --muted: #9aa7b2;
+            --accent: #2dd4bf;
+            --glass: rgba(255, 255, 255, 0.04);
+            --glass-2: rgba(255, 255, 255, 0.02);
+            --maxw: 1100px;
+            --radius: 14px;
+            --glass-border: rgba(255, 255, 255, 0.06);
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(180deg, #071025 0%, var(--bg) 60%);
+            color: #e6eef6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            line-height: 1.45;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrap {
+            width: 100%;
+            max-width: var(--maxw);
+        }
+
+        header.hero {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 28px;
+            align-items: center;
+            margin-bottom: 28px
+        }
+
+        .card {
+            background: linear-gradient(180deg, var(--card), rgba(11, 18, 32, 0.8));
+            border-radius: var(--radius);
+            padding: 22px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6)
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: -0.4px
+        }
+
+        .sub {
+            color: var(--muted);
+            margin-top: 8px
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 10px;
+            margin-top: 16px
+        }
+
+        .btn {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 10px 12px;
+            border-radius: 10px;
+            color: inherit;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .btn.primary {
+            background: linear-gradient(90deg, var(--accent), #60a5fa);
+            color: #042028;
+            border: none
+        }
+
+        /* skills & grid */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 22px
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px
+        }
+
+        .skill-pill {
+            background: var(--glass);
+            padding: 8px 10px;
+            border-radius: 8px;
+            color: var(--muted);
+            font-weight: 600;
+            font-size: 13px
+        }
+
+        /* projects */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 18px
+        }
+
+        .project-card {
+            padding: 16px;
+            border-radius: 12px;
+            background: var(--glass-2);
+            border: 1px solid rgba(255, 255, 255, 0.03)
+        }
+
+        .project-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center
+        }
+
+        .badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.04);
+            padding: 6px 8px;
+            border-radius: 8px;
+            font-size: 12px;
+            color: var(--muted)
+        }
+
+        .project-desc {
+            color: var(--muted);
+            margin-top: 10px;
+            font-size: 14px
+        }
+
+        /* timeline */
+        .timeline {
+            margin-top: 22px
+        }
+
+        .timeline .item {
+            display: flex;
+            gap: 14px;
+            padding: 14px 10px;
+            border-radius: 12px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+            border: 1px solid rgba(255, 255, 255, 0.02);
+            margin-bottom: 12px
+        }
+
+        .timeline .date {
+            min-width: 110px;
+            color: var(--muted);
+            font-weight: 700
+        }
+
+        /* learning & contact */
+        .learning {
+            display: flex;
+            flex-direction: column;
+            gap: 8px
+        }
+
+        .contact {
+            display: flex;
+            flex-direction: column;
+            gap: 6px
+        }
+
+        footer {
+            margin-top: 26px;
+            color: var(--muted);
+            text-align: center
+        }
+
+        /* responsive */
+        @media (max-width:980px) {
+            header.hero {
+                grid-template-columns: 1fr;
+            }
+
+            .grid-2 {
+                grid-template-columns: 1fr
+            }
+
+            .projects {
+                grid-template-columns: 1fr
+            }
+        }
+
+        /* small animations */
+        .floating {
+            transform: translateY(0);
+            animation: float 6s ease-in-out infinite
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-8px)
+            }
+
+            100% {
+                transform: translateY(0)
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <header class="hero">
+            <div class="card">
+                <h1>Vimit — Senior Consultant & SRE</h1>
+                <div class="sub">Engineering scalable backends, reliable cloud platforms, and automation that works.
+                </div>
+
+                <div style="margin-top:16px;color:var(--muted);font-size:14px">
+                    Senior Consultant and DevOps/SRE Engineer with 8+ years experience designing, developing, and
+                    automating large-scale distributed systems using Python, AWS, Docker, and CI/CD pipelines.
+                </div>
+
+                <div class="hero-cta">
+                    <a class="btn primary" href="#projects">View Projects</a>
+                    <a class="btn" href="#contact">Contact</a>
+                    <a class="btn" href="#" id="downloadResume">Download Resume</a>
+                </div>
+
+                <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+                    <div
+                        style="background:linear-gradient(90deg,var(--accent),#60a5fa);padding:10px;border-radius:12px;font-weight:700">
+                        Python • AWS • DevOps</div>
+                    <div style="color:var(--muted);font-size:13px">Based in Bengaluru • talk2vimit@gmail.com</div>
+                </div>
+
+            </div>
+
+            <aside class="card floating" style="padding:18px">
+                <h3 style="margin:0 0 8px 0">Skills</h3>
+                <div class="skills">
+                    <div class="skill-pill">Python (Django, FastAPI, Flask)</div>
+                    <div class="skill-pill">AWS (EC2, S3, CloudFormation)</div>
+                    <div class="skill-pill">CI/CD (Jenkins, GitLab CI)</div>
+                    <div class="skill-pill">Docker & Containers</div>
+                    <div class="skill-pill">Prometheus & Grafana</div>
+                    <div class="skill-pill">PostgreSQL & MongoDB</div>
+                    <div class="skill-pill">Vue.js & Vuetify</div>
+                    <div class="skill-pill">Redis, ELK, Boto3</div>
+                </div>
+
+                <div style="margin-top:14px">
+                    <h4 style="margin:0 0 8px 0">What I’m Learning Now</h4>
+                    <div class="learning">
+                        <div style="color:var(--muted)">Advanced AWS networking (VPC, Transit Gateway)</div>
+                        <div style="color:var(--muted)">PySpark fundamentals</div>
+                        <div style="color:var(--muted)">AI/ML concepts & practical workflows</div>
+                        <div style="color:var(--muted)">Clean backend architecture patterns</div>
+                    </div>
+                </div>
+            </aside>
+        </header>
+
+        <section id="projects" class="card">
+            <h2 style="margin-top:0">Featured Projects</h2>
+            <div class="projects">
+                <article class="project-card">
+                    <div class="project-title"><strong>SRE — Autoremediation, CloudNow, Service Desk, Backup &
+                            Monitoring</strong>
+                        <div class="badges"><span class="badge">Python</span><span class="badge">FastAPI</span><span
+                                class="badge">Prometheus</span></div>
+                    </div>
+                    <div class="project-desc">Led development of SRE tooling to automate remediation, backups, alerting
+                        and service management — improving mean time to recovery and reducing manual toil. Integrated
+                        Prometheus, Grafana and ELK for end-to-end observability.</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title"><strong>Simulation Center (TEL, CCL, NEL)</strong>
+                        <div class="badges"><span class="badge">Django</span><span class="badge">Vue.js</span><span
+                                class="badge">PostgreSQL</span></div>
+                    </div>
+                    <div class="project-desc">Contributed to a training & evaluation platform — back-end microservices,
+                        dashboards and performance optimizations to support lab environments at scale.</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title"><strong>SafelyBack, MoveTek, Travel Services, Rento Space (Platform
+                            Suite)</strong>
+                        <div class="badges"><span class="badge">Django</span><span class="badge">Docker</span><span
+                                class="badge">S3 / Lambda</span></div>
+                    </div>
+                    <div class="project-desc">Worked across payments, rental & travel platforms building APIs,
+                        background jobs, storage integrations and automation for reliable operations.</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title"><strong>TradeIndia.com & HRM Systems</strong>
+                        <div class="badges"><span class="badge">Python</span><span class="badge">Redis</span><span
+                                class="badge">ELK</span></div>
+                    </div>
+                    <div class="project-desc">Contributed to e-commerce platform and HR management modules focusing on
+                        uptime, caching strategies, and logging/monitoring pipelines.</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title"><strong>Mappls & GIS Systems</strong>
+                        <div class="badges"><span class="badge">ArcGIS</span><span class="badge">QGIS</span><span
+                                class="badge">Spatial DB</span></div>
+                    </div>
+                    <div class="project-desc">Built geospatial tools and visualizations integrating ArcGIS/QGIS and
+                        spatial database backends for mapping-focused applications.</div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-title"><strong>Internal Dashboards & Automation</strong>
+                        <div class="badges"><span class="badge">Vue.js</span><span class="badge">FastAPI</span><span
+                                class="badge">Jenkins</span></div>
+                    </div>
+                    <div class="project-desc">Designed internal operational dashboards, CI/CD automation and
+                        infrastructure provisioning scripts using CloudFormation and Boto3.</div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="timeline card">
+            <h2 style="margin-top:0">Experience</h2>
+            <div class="item">
+                <div class="date">Sep 2023 — Present</div>
+                <div><strong>Senior Consultant 2 — Hitachi</strong>
+                    <div style="color:var(--muted);margin-top:6px">Leading SRE initiatives, FastAPI microservices,
+                        CloudFormation + Boto3 automation, Jenkins CI/CD and custom monitoring stacks
+                        (Prometheus/Grafana/ELK).</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="date">Dec 2021 — Sep 2023</div>
+                <div><strong>Professional II — Capgemini</strong>
+                    <div style="color:var(--muted);margin-top:6px">Full-stack and platform work using
+                        Python/Django/FastAPI and Vue.js; architected scaling and deployment strategies, load balancing
+                        and caching optimizations. Mentored developers and enforced best practices.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="date">Jun 2020 — Nov 2021</div>
+                <div><strong>Software Developer — Nuage BizTech</strong>
+                    <div style="color:var(--muted);margin-top:6px">Backend APIs (DRF), deployment with Docker, Nginx and
+                        automation scripts.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="date">Aug 2019 — Jun 2020</div>
+                <div><strong>Software Developer — Infocom Network (TradeIndia)</strong>
+                    <div style="color:var(--muted);margin-top:6px">E-commerce & B2B platform feature development,
+                        performance tuning.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="date">Apr 2018 — Aug 2019</div>
+                <div><strong>GIS Developer — CE Info System (MapmyIndia)</strong>
+                    <div style="color:var(--muted);margin-top:6px">Geospatial applications, spatial data processing and
+                        map visualizations.</div>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="date">Nov 2017 — Apr 2018</div>
+                <div><strong>GIS Executive — Ramtech</strong>
+                    <div style="color:var(--muted);margin-top:6px">Support and development for GIS tools using ArcGIS
+                        and QGIS.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" id="contact">
+            <h2 style="margin-top:0">Contact</h2>
+            <div class="grid-2">
+                <div>
+                    <div style="color:var(--muted);margin-bottom:10px">Email</div>
+                    <div style="font-weight:700">talk2vimit@gmail.com</div>
+
+                    <div style="color:var(--muted);margin-top:12px;margin-bottom:10px">Phone</div>
+                    <div style="font-weight:700">+91-9971572155</div>
+
+                    <div style="color:var(--muted);margin-top:12px;margin-bottom:10px">Location</div>
+                    <div style="font-weight:700">Bengaluru, Karnataka, India</div>
+
+                    <div style="margin-top:16px">
+                        <a class="btn" href="#">GitHub</a>
+                        <a class="btn" href="#">LinkedIn</a>
+                    </div>
+                </div>
+
+                <div>
+                    <form onsubmit="event.preventDefault();alert('Message sent — replace this with real form handler');"
+                        style="display:flex;flex-direction:column;gap:8px">
+                        <input placeholder="Your name" required
+                            style="padding:10px;border-radius:8px;border:1px solid var(--glass-border);background:transparent;color:inherit" />
+                        <input placeholder="Your email" required
+                            style="padding:10px;border-radius:8px;border:1px solid var(--glass-border);background:transparent;color:inherit" />
+                        <textarea placeholder="Message" rows="4"
+                            style="padding:10px;border-radius:8px;border:1px solid var(--glass-border);background:transparent;color:inherit"></textarea>
+                        <button class="btn primary" type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div style="font-weight:600">Awards & Recognition</div>
+            <div style="color:var(--muted);margin-top:6px">Pinnacle Award, Best Performer, Highest Rating, Employee of
+                the Month.</div>
+            <div style="margin-top:10px;color:var(--muted);font-size:13px">Built with ❤️ for recruiters & engineering
+                managers.</div>
+        </footer>
+    </div>
+
+    <script>
+        // Quick helpers: wire up resume download to user file (replace link as needed)
+        document.getElementById('downloadResume').addEventListener('click', function (e) {
+            e.preventDefault();
+            // Replace this URL with your hosted resume file or data URL
+            const resumeUrl = '#';
+            if (resumeUrl === '#') {
+                alert('Replace the placeholder resume link in the HTML with the path to your PDF (e.g., /assets/VIMIT_CV_Nov25.pdf)');
+            } else {
+                window.open(resumeUrl, '_blank');
+            }
+        });
+    </script>
+</body>
+
+</html>
